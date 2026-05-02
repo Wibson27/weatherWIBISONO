@@ -1,0 +1,604 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F3D214F22FA59C1200E2441B /* weatherWIBISONOApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3D214F12FA59C1200E2441B /* weatherWIBISONOApp.swift */; };
+		F3D214F42FA59C1200E2441B /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3D214F32FA59C1200E2441B /* ContentView.swift */; };
+		F3D214F62FA59C1300E2441B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F3D214F52FA59C1300E2441B /* Assets.xcassets */; };
+		F3D214F92FA59C1300E2441B /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F3D214F82FA59C1300E2441B /* Preview Assets.xcassets */; };
+		F3D215032FA59C1300E2441B /* weatherWIBISONOTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3D215022FA59C1300E2441B /* weatherWIBISONOTests.swift */; };
+		F3D2150D2FA59C1300E2441B /* weatherWIBISONOUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3D2150C2FA59C1300E2441B /* weatherWIBISONOUITests.swift */; };
+		F3D2150F2FA59C1300E2441B /* weatherWIBISONOUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3D2150E2FA59C1300E2441B /* weatherWIBISONOUITestsLaunchTests.swift */; };
+		F3D215B12FA59C1400E2441B /* WeatherModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3D215B02FA59C1400E2441B /* WeatherModel.swift */; };
+		F3D215B32FA59C1400E2441B /* WeatherService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3D215B22FA59C1400E2441B /* WeatherService.swift */; };
+		F3D215B52FA59C1400E2441B /* LocationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3D215B42FA59C1400E2441B /* LocationManager.swift */; };
+		F3D215B72FA59C1400E2441B /* WeatherViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3D215B62FA59C1400E2441B /* WeatherViewModel.swift */; };
+		F3D215C12FA59C1400E2441B /* CitySearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3D215C02FA59C1400E2441B /* CitySearchView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F3D214FF2FA59C1300E2441B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F3D214E62FA59C1100E2441B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F3D214ED2FA59C1100E2441B;
+			remoteInfo = weatherWIBISONO;
+		};
+		F3D215092FA59C1300E2441B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F3D214E62FA59C1100E2441B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F3D214ED2FA59C1100E2441B;
+			remoteInfo = weatherWIBISONO;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		F3D214EE2FA59C1200E2441B /* weatherWIBISONO.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = weatherWIBISONO.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F3D214F12FA59C1200E2441B /* weatherWIBISONOApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = weatherWIBISONOApp.swift; sourceTree = "<group>"; };
+		F3D214F32FA59C1200E2441B /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		F3D214F52FA59C1300E2441B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F3D214F82FA59C1300E2441B /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		F3D214FE2FA59C1300E2441B /* weatherWIBISONOTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = weatherWIBISONOTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F3D215022FA59C1300E2441B /* weatherWIBISONOTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = weatherWIBISONOTests.swift; sourceTree = "<group>"; };
+		F3D215082FA59C1300E2441B /* weatherWIBISONOUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = weatherWIBISONOUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F3D2150C2FA59C1300E2441B /* weatherWIBISONOUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = weatherWIBISONOUITests.swift; sourceTree = "<group>"; };
+		F3D2150E2FA59C1300E2441B /* weatherWIBISONOUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = weatherWIBISONOUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		F3D215B02FA59C1400E2441B /* WeatherModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherModel.swift; sourceTree = "<group>"; };
+		F3D215B22FA59C1400E2441B /* WeatherService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherService.swift; sourceTree = "<group>"; };
+		F3D215B42FA59C1400E2441B /* LocationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationManager.swift; sourceTree = "<group>"; };
+		F3D215B62FA59C1400E2441B /* WeatherViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherViewModel.swift; sourceTree = "<group>"; };
+		F3D215C02FA59C1400E2441B /* CitySearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CitySearchView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F3D214EB2FA59C1100E2441B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F3D214FB2FA59C1300E2441B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F3D215052FA59C1300E2441B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F3D214E52FA59C1100E2441B = {
+			isa = PBXGroup;
+			children = (
+				F3D214F02FA59C1200E2441B /* weatherWIBISONO */,
+				F3D215012FA59C1300E2441B /* weatherWIBISONOTests */,
+				F3D2150B2FA59C1300E2441B /* weatherWIBISONOUITests */,
+				F3D214EF2FA59C1200E2441B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F3D214EF2FA59C1200E2441B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F3D214EE2FA59C1200E2441B /* weatherWIBISONO.app */,
+				F3D214FE2FA59C1300E2441B /* weatherWIBISONOTests.xctest */,
+				F3D215082FA59C1300E2441B /* weatherWIBISONOUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F3D214F02FA59C1200E2441B /* weatherWIBISONO */ = {
+			isa = PBXGroup;
+			children = (
+				F3D214F12FA59C1200E2441B /* weatherWIBISONOApp.swift */,
+				F3D214F32FA59C1200E2441B /* ContentView.swift */,
+				F3D215B02FA59C1400E2441B /* WeatherModel.swift */,
+				F3D215B22FA59C1400E2441B /* WeatherService.swift */,
+				F3D215B42FA59C1400E2441B /* LocationManager.swift */,
+				F3D215B62FA59C1400E2441B /* WeatherViewModel.swift */,
+				F3D215C02FA59C1400E2441B /* CitySearchView.swift */,
+				F3D214F52FA59C1300E2441B /* Assets.xcassets */,
+				F3D214F72FA59C1300E2441B /* Preview Content */,
+			);
+			path = weatherWIBISONO;
+			sourceTree = "<group>";
+		};
+		F3D214F72FA59C1300E2441B /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				F3D214F82FA59C1300E2441B /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		F3D215012FA59C1300E2441B /* weatherWIBISONOTests */ = {
+			isa = PBXGroup;
+			children = (
+				F3D215022FA59C1300E2441B /* weatherWIBISONOTests.swift */,
+			);
+			path = weatherWIBISONOTests;
+			sourceTree = "<group>";
+		};
+		F3D2150B2FA59C1300E2441B /* weatherWIBISONOUITests */ = {
+			isa = PBXGroup;
+			children = (
+				F3D2150C2FA59C1300E2441B /* weatherWIBISONOUITests.swift */,
+				F3D2150E2FA59C1300E2441B /* weatherWIBISONOUITestsLaunchTests.swift */,
+			);
+			path = weatherWIBISONOUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F3D214ED2FA59C1100E2441B /* weatherWIBISONO */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F3D215122FA59C1300E2441B /* Build configuration list for PBXNativeTarget "weatherWIBISONO" */;
+			buildPhases = (
+				F3D214EA2FA59C1100E2441B /* Sources */,
+				F3D214EB2FA59C1100E2441B /* Frameworks */,
+				F3D214EC2FA59C1100E2441B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = weatherWIBISONO;
+			productName = weatherWIBISONO;
+			productReference = F3D214EE2FA59C1200E2441B /* weatherWIBISONO.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F3D214FD2FA59C1300E2441B /* weatherWIBISONOTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F3D215152FA59C1300E2441B /* Build configuration list for PBXNativeTarget "weatherWIBISONOTests" */;
+			buildPhases = (
+				F3D214FA2FA59C1300E2441B /* Sources */,
+				F3D214FB2FA59C1300E2441B /* Frameworks */,
+				F3D214FC2FA59C1300E2441B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F3D215002FA59C1300E2441B /* PBXTargetDependency */,
+			);
+			name = weatherWIBISONOTests;
+			productName = weatherWIBISONOTests;
+			productReference = F3D214FE2FA59C1300E2441B /* weatherWIBISONOTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F3D215072FA59C1300E2441B /* weatherWIBISONOUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F3D215182FA59C1300E2441B /* Build configuration list for PBXNativeTarget "weatherWIBISONOUITests" */;
+			buildPhases = (
+				F3D215042FA59C1300E2441B /* Sources */,
+				F3D215052FA59C1300E2441B /* Frameworks */,
+				F3D215062FA59C1300E2441B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F3D2150A2FA59C1300E2441B /* PBXTargetDependency */,
+			);
+			name = weatherWIBISONOUITests;
+			productName = weatherWIBISONOUITests;
+			productReference = F3D215082FA59C1300E2441B /* weatherWIBISONOUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F3D214E62FA59C1100E2441B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1430;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					F3D214ED2FA59C1100E2441B = {
+						CreatedOnToolsVersion = 14.3.1;
+					};
+					F3D214FD2FA59C1300E2441B = {
+						CreatedOnToolsVersion = 14.3.1;
+						TestTargetID = F3D214ED2FA59C1100E2441B;
+					};
+					F3D215072FA59C1300E2441B = {
+						CreatedOnToolsVersion = 14.3.1;
+						TestTargetID = F3D214ED2FA59C1100E2441B;
+					};
+				};
+			};
+			buildConfigurationList = F3D214E92FA59C1100E2441B /* Build configuration list for PBXProject "weatherWIBISONO" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F3D214E52FA59C1100E2441B;
+			productRefGroup = F3D214EF2FA59C1200E2441B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F3D214ED2FA59C1100E2441B /* weatherWIBISONO */,
+				F3D214FD2FA59C1300E2441B /* weatherWIBISONOTests */,
+				F3D215072FA59C1300E2441B /* weatherWIBISONOUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F3D214EC2FA59C1100E2441B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F3D214F92FA59C1300E2441B /* Preview Assets.xcassets in Resources */,
+				F3D214F62FA59C1300E2441B /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F3D214FC2FA59C1300E2441B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F3D215062FA59C1300E2441B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F3D214EA2FA59C1100E2441B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F3D214F42FA59C1200E2441B /* ContentView.swift in Sources */,
+				F3D214F22FA59C1200E2441B /* weatherWIBISONOApp.swift in Sources */,
+				F3D215B12FA59C1400E2441B /* WeatherModel.swift in Sources */,
+				F3D215B32FA59C1400E2441B /* WeatherService.swift in Sources */,
+				F3D215B52FA59C1400E2441B /* LocationManager.swift in Sources */,
+				F3D215B72FA59C1400E2441B /* WeatherViewModel.swift in Sources */,
+				F3D215C12FA59C1400E2441B /* CitySearchView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F3D214FA2FA59C1300E2441B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F3D215032FA59C1300E2441B /* weatherWIBISONOTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F3D215042FA59C1300E2441B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F3D2150D2FA59C1300E2441B /* weatherWIBISONOUITests.swift in Sources */,
+				F3D2150F2FA59C1300E2441B /* weatherWIBISONOUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F3D215002FA59C1300E2441B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F3D214ED2FA59C1100E2441B /* weatherWIBISONO */;
+			targetProxy = F3D214FF2FA59C1300E2441B /* PBXContainerItemProxy */;
+		};
+		F3D2150A2FA59C1300E2441B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F3D214ED2FA59C1100E2441B /* weatherWIBISONO */;
+			targetProxy = F3D215092FA59C1300E2441B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		F3D215102FA59C1300E2441B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F3D215112FA59C1300E2441B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F3D215132FA59C1300E2441B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"weatherWIBISONO/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Weather uses your location to show the local forecast.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rifqi.weatherWIBISONO;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F3D215142FA59C1300E2441B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Weather uses your location to show the local forecast.";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"weatherWIBISONO/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rifqi.weatherWIBISONO;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F3D215162FA59C1300E2441B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rifqi.weatherWIBISONOTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/weatherWIBISONO.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/weatherWIBISONO";
+			};
+			name = Debug;
+		};
+		F3D215172FA59C1300E2441B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rifqi.weatherWIBISONOTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/weatherWIBISONO.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/weatherWIBISONO";
+			};
+			name = Release;
+		};
+		F3D215192FA59C1300E2441B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rifqi.weatherWIBISONOUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = weatherWIBISONO;
+			};
+			name = Debug;
+		};
+		F3D2151A2FA59C1300E2441B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rifqi.weatherWIBISONOUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = weatherWIBISONO;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F3D214E92FA59C1100E2441B /* Build configuration list for PBXProject "weatherWIBISONO" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F3D215102FA59C1300E2441B /* Debug */,
+				F3D215112FA59C1300E2441B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F3D215122FA59C1300E2441B /* Build configuration list for PBXNativeTarget "weatherWIBISONO" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F3D215132FA59C1300E2441B /* Debug */,
+				F3D215142FA59C1300E2441B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F3D215152FA59C1300E2441B /* Build configuration list for PBXNativeTarget "weatherWIBISONOTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F3D215162FA59C1300E2441B /* Debug */,
+				F3D215172FA59C1300E2441B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F3D215182FA59C1300E2441B /* Build configuration list for PBXNativeTarget "weatherWIBISONOUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F3D215192FA59C1300E2441B /* Debug */,
+				F3D2151A2FA59C1300E2441B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F3D214E62FA59C1100E2441B /* Project object */;
+}
